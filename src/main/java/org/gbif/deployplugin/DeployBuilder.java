@@ -17,8 +17,6 @@ import java.util.Collections;
 import java.util.Map;
 import java.util.Optional;
 
-import javax.annotation.Nullable;
-
 import com.cloudbees.plugins.credentials.CredentialsMatchers;
 import com.cloudbees.plugins.credentials.CredentialsProvider;
 import com.cloudbees.plugins.credentials.common.StandardUsernameListBoxModel;
@@ -27,6 +25,7 @@ import com.cloudbees.plugins.credentials.domains.DomainRequirement;
 import com.google.common.base.Strings;
 import com.google.common.base.Throwables;
 import com.google.common.collect.Maps;
+import edu.umd.cs.findbugs.annotations.CheckForNull;
 import freemarker.template.Configuration;
 import freemarker.template.Template;
 import freemarker.template.TemplateException;
@@ -97,7 +96,7 @@ public class DeployBuilder extends Notifier {
     private DeployType deployType;
 
     @DataBoundConstructor
-    public DeployOption(String value, @Nullable OptionalDeployArtifact optionalDeployArtifact){
+    public DeployOption(String value, @CheckForNull OptionalDeployArtifact optionalDeployArtifact){
       deployType = DeployType.valueOf(value);
       this.optionalDeployArtifact = optionalDeployArtifact;
     }
