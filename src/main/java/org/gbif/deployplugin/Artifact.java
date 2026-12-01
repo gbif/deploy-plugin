@@ -26,6 +26,7 @@ public class Artifact {
       .add(new Artifact("org.gbif.directory",     "directory-ws", "spring"))
       .add(new Artifact("org.gbif.maps",          "event-vectortile-server", "spring"))
       .add(new Artifact("org.gbif.occurrence",    "event-ws", "spring"))
+      .add(new Artifact("org.gbif",               "flow-orchestrator-ws", "spring"))
       .add(new Artifact("org.gbif.geocode",       "geocode-ws", "spring"))
       .add(new Artifact("org.gbif.literature",    "literature-ws", "spring"))
       .add(new Artifact("org.catalogueoflife",    "matching-ws", "docker", "dyntaxa", "dyntaxa-latest"))
